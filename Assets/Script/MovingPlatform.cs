@@ -10,7 +10,6 @@ public class MovingPlatform : MonoBehaviour
     int index;
     void Start()
     {
-        currentSpeed = speed;
         transform.position = points[startingPoint].position;
     }
 
@@ -34,7 +33,6 @@ public class MovingPlatform : MonoBehaviour
 
         if (CompareTag("Vertical Plataform"))
         {
-            speed = 2;
             currentSpeed = speed;
         }
     }
