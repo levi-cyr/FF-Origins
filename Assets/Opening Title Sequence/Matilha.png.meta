@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 2a081aea8701d91bca00fdf3acdd124a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5608558254274752175
+    second: Matilha_0
+  - first:
+      213: 6804247286500845703
+    second: Matilha_1
+  - first:
+      213: 7145067020392212911
+    second: Matilha_2
+  - first:
+      213: -1148805122595227877
+    second: Matilha_3
+  - first:
+      213: 8358367251176677427
+    second: Matilha_4
+  - first:
+      213: -8490278080643144766
+    second: Matilha_5
+  - first:
+      213: -4618760411451774219
+    second: Matilha_6
+  - first:
+      213: 8894560931894666055
+    second: Matilha_7
+  - first:
+      213: 1024883955986082774
+    second: Matilha_8
+  - first:
+      213: 4960022451749410472
+    second: Matilha_9
+  - first:
+      213: -5710199613881459870
+    second: Matilha_10
+  - first:
+      213: -7250216795707161511
+    second: Matilha_11
+  - first:
+      213: 269341249996922701
+    second: Matilha_12
+  - first:
+      213: -6370855368358074119
+    second: Matilha_13
+  - first:
+      213: -4193430755208610464
+    second: Matilha_14
+  - first:
+      213: 2216653788465132322
+    second: Matilha_15
+  - first:
+      213: -437770173224696874
+    second: Matilha_16
+  - first:
+      213: -8263101890616810859
+    second: Matilha_17
+  - first:
+      213: 3814408585220591781
+    second: Matilha_18
+  - first:
+      213: -7646988126811243712
+    second: Matilha_19
+  - first:
+      213: 3264297018087577762
+    second: Matilha_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Matilha_0
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 500
+        width: 80
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faea120540a95dd40800000000000000
+      internalID: 5608558254274752175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_1
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 500
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7886ccb4bda8d6e50800000000000000
+      internalID: 6804247286500845703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_2
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 500
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa926de4990682360800000000000000
+      internalID: 7145067020392212911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_3
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 500
+        width: 15
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17ff8fd3df9e00f0800000000000000
+      internalID: -1148805122595227877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_4
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 500
+        width: 51
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330e4acfab2eef370800000000000000
+      internalID: 8358367251176677427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_5
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 500
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3eafea1197c2a80800000000000000
+      internalID: -8490278080643144766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_6
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 500
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faa7c480edd6efb0800000000000000
+      internalID: -4618760411451774219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_7
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 500
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74326aaca04df6b70800000000000000
+      internalID: 8894560931894666055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_8
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 498
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db2c84278e193e00800000000000000
+      internalID: 1024883955986082774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_9
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 500
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a65c7af32a85d440800000000000000
+      internalID: 4960022451749410472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_10
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 500
+        width: 61
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bd50284bb41c0b0800000000000000
+      internalID: -5710199613881459870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_11
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 500
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954cd43dc3e026b90800000000000000
+      internalID: -7250216795707161511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_12
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 500
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f1d699074ecb300800000000000000
+      internalID: 269341249996922701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_13
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 500
+        width: 49
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f860a5fbcc2697a0800000000000000
+      internalID: -6370855368358074119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_14
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 498
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06db79522f0fdc5c0800000000000000
+      internalID: -4193430755208610464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_15
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 500
+        width: 15
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223fc7350e223ce10800000000000000
+      internalID: 2216653788465132322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_16
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 500
+        width: 80
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d34eabc85abce9f0800000000000000
+      internalID: -437770173224696874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_17
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 500
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5922dea3c90935d80800000000000000
+      internalID: -8263101890616810859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_18
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 498
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0164e06608fe430800000000000000
+      internalID: 3814408585220591781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_19
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 500
+        width: 58
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b39cb60d070e590800000000000000
+      internalID: -7646988126811243712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha_20
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 498
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a81a7cc7dc1d4d20800000000000000
+      internalID: 3264297018087577762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Matilha_0: 5608558254274752175
+      Matilha_1: 6804247286500845703
+      Matilha_10: -5710199613881459870
+      Matilha_11: -7250216795707161511
+      Matilha_12: 269341249996922701
+      Matilha_13: -6370855368358074119
+      Matilha_14: -4193430755208610464
+      Matilha_15: 2216653788465132322
+      Matilha_16: -437770173224696874
+      Matilha_17: -8263101890616810859
+      Matilha_18: 3814408585220591781
+      Matilha_19: -7646988126811243712
+      Matilha_2: 7145067020392212911
+      Matilha_20: 3264297018087577762
+      Matilha_3: -1148805122595227877
+      Matilha_4: 8358367251176677427
+      Matilha_5: -8490278080643144766
+      Matilha_6: -4618760411451774219
+      Matilha_7: 8894560931894666055
+      Matilha_8: 1024883955986082774
+      Matilha_9: 4960022451749410472
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 52626fb28c5c111c7806edf26b507daf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6481186156503326544
+    second: Matilha Presents_0
+  - first:
+      213: -4927985121365696291
+    second: Matilha Presents_1
+  - first:
+      213: -8617773854388965269
+    second: Matilha Presents_2
+  - first:
+      213: -7919548287134389324
+    second: Matilha Presents_3
+  - first:
+      213: 6727490079975415485
+    second: Matilha Presents_4
+  - first:
+      213: -7795615111248660648
+    second: Matilha Presents_5
+  - first:
+      213: -5909354631983530810
+    second: Matilha Presents_6
+  - first:
+      213: -4037563780443556500
+    second: Matilha Presents_7
+  - first:
+      213: 5957057624418273966
+    second: Matilha Presents_8
+  - first:
+      213: -738035537264212845
+    second: Matilha Presents_9
+  - first:
+      213: -4063144719237035971
+    second: Matilha Presents_10
+  - first:
+      213: -7286442986791528253
+    second: Matilha Presents_11
+  - first:
+      213: -190597734388345040
+    second: Matilha Presents_12
+  - first:
+      213: -8335599861041007497
+    second: Matilha Presents_13
+  - first:
+      213: -2438639480522042963
+    second: Matilha Presents_14
+  - first:
+      213: 5603118046951312015
+    second: Matilha Presents_15
+  - first:
+      213: 477693233126547760
+    second: Matilha Presents_16
+  - first:
+      213: -2360450931062712621
+    second: Matilha Presents_17
+  - first:
+      213: -6792455823476749395
+    second: Matilha Presents_18
+  - first:
+      213: -4731579241246477997
+    second: Matilha Presents_19
+  - first:
+      213: 430816356723232426
+    second: Matilha Presents_20
+  - first:
+      213: -1996817191684216156
+    second: Matilha Presents_21
+  - first:
+      213: 7152831199396942688
+    second: Matilha Presents_22
+  - first:
+      213: -1807219115626299014
+    second: Matilha Presents_23
+  - first:
+      213: -3947552866917435753
+    second: Matilha Presents_24
+  - first:
+      213: -78997831881321850
+    second: Matilha Presents_25
+  - first:
+      213: 5425339848130281945
+    second: Matilha Presents_26
+  - first:
+      213: -6733363279150079285
+    second: Matilha Presents_27
+  - first:
+      213: -1186295246116354072
+    second: Matilha Presents_28
+  - first:
+      213: 2140170512975107329
+    second: Matilha Presents_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Matilha Presents_0
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 492
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f5f85787cc1f950800000000000000
+      internalID: 6481186156503326544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_1
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 492
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0669644a74c9bb0800000000000000
+      internalID: -4927985121365696291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_2
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 492
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b603f7e9654876880800000000000000
+      internalID: -8617773854388965269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_3
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 492
+        width: 11
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb2dcbdacc181290800000000000000
+      internalID: -7919548287134389324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_4
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 492
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe16ee7598dc5d50800000000000000
+      internalID: 6727490079975415485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_5
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 492
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8573b58fb5960d390800000000000000
+      internalID: -7795615111248660648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_6
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 492
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccffc47541cdfda0800000000000000
+      internalID: -5909354631983530810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_7
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 492
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65bda43221b7f7c0800000000000000
+      internalID: -4037563780443556500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_8
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 491
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaacbf9f858bba250800000000000000
+      internalID: 5957057624418273966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_9
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 492
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39480c1d698f1c5f0800000000000000
+      internalID: -738035537264212845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_10
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 492
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d384fd2c76fcc97c0800000000000000
+      internalID: -4063144719237035971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_11
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 492
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8972075ba51ea90800000000000000
+      internalID: -7286442986791528253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_12
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 492
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037d9c2de5cda5df0800000000000000
+      internalID: -190597734388345040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_13
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 492
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774fadc1710025c80800000000000000
+      internalID: -8335599861041007497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_14
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 491
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da19d3c1056382ed0800000000000000
+      internalID: -2438639480522042963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_15
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 492
+        width: 10
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a0d175d2642cd40800000000000000
+      internalID: 5603118046951312015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_16
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 492
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031ad10f67b11a600800000000000000
+      internalID: 477693233126547760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_17
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 492
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d65448626efd3fd0800000000000000
+      internalID: -2360450931062712621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_18
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 491
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab8221aa695cb1a0800000000000000
+      internalID: -6792455823476749395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_19
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 492
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35134e2cfbd065eb0800000000000000
+      internalID: -4731579241246477997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_20
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 491
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae8ae1a1319af500800000000000000
+      internalID: 430816356723232426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_21
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 492
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aae4400851e944e0800000000000000
+      internalID: -1996817191684216156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_22
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 492
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063d26a1416f34360800000000000000
+      internalID: 7152831199396942688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_23
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 492
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a718cc51ac77be6e0800000000000000
+      internalID: -1807219115626299014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_24
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 492
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796bf4325997739c0800000000000000
+      internalID: -3947552866917435753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_25
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 491
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68210b4f3e757eef0800000000000000
+      internalID: -78997831881321850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_26
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 492
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1c391e8ddaa4b40800000000000000
+      internalID: 5425339848130281945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_27
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 491
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2a992c5c94e82a0800000000000000
+      internalID: -6733363279150079285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_28
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 492
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7008842ce698fe0800000000000000
+      internalID: -1186295246116354072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Matilha Presents_29
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 492
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10595a01eb963bd10800000000000000
+      internalID: 2140170512975107329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Matilha Presents_0: 6481186156503326544
+      Matilha Presents_1: -4927985121365696291
+      Matilha Presents_10: -4063144719237035971
+      Matilha Presents_11: -7286442986791528253
+      Matilha Presents_12: -190597734388345040
+      Matilha Presents_13: -8335599861041007497
+      Matilha Presents_14: -2438639480522042963
+      Matilha Presents_15: 5603118046951312015
+      Matilha Presents_16: 477693233126547760
+      Matilha Presents_17: -2360450931062712621
+      Matilha Presents_18: -6792455823476749395
+      Matilha Presents_19: -4731579241246477997
+      Matilha Presents_2: -8617773854388965269
+      Matilha Presents_20: 430816356723232426
+      Matilha Presents_21: -1996817191684216156
+      Matilha Presents_22: 7152831199396942688
+      Matilha Presents_23: -1807219115626299014
+      Matilha Presents_24: -3947552866917435753
+      Matilha Presents_25: -78997831881321850
+      Matilha Presents_26: 5425339848130281945
+      Matilha Presents_27: -6733363279150079285
+      Matilha Presents_28: -1186295246116354072
+      Matilha Presents_29: 2140170512975107329
+      Matilha Presents_3: -7919548287134389324
+      Matilha Presents_4: 6727490079975415485
+      Matilha Presents_5: -7795615111248660648
+      Matilha Presents_6: -5909354631983530810
+      Matilha Presents_7: -4037563780443556500
+      Matilha Presents_8: 5957057624418273966
+      Matilha Presents_9: -738035537264212845
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
