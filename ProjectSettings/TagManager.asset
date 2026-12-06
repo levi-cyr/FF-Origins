@@ -8,6 +8,7 @@ TagManager:
   - Vertical Plataform
   - EnemyHead
   - Death Collider
+  - NPC
   layers:
   - Default
   - TransparentFX
