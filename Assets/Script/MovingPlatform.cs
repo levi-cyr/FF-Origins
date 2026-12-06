@@ -2,13 +2,15 @@ using UnityEngine;
 
 public class MovingPlatform : MonoBehaviour
 {
-    public float speed;
+    public float speed = 2;
+    public float currentSpeed = 2;
     public int startingPoint;
     public Transform[] points;
 
     int index;
     void Start()
     {
+        currentSpeed = speed;
         transform.position = points[startingPoint].position;
     }
 
@@ -23,12 +25,18 @@ public class MovingPlatform : MonoBehaviour
             }
         }
 
-        transform.position = Vector2.MoveTowards(transform.position, points[index].position, speed * Time.deltaTime);
+        transform.position = Vector2.MoveTowards(transform.position, points[index].position, currentSpeed * Time.deltaTime);
     }
 
     void OnCollisionEnter2D(Collision2D collision)
     {
         collision.transform.SetParent(transform);
+
+        if (CompareTag("Vertical Plataform"))
+        {
+            speed = 2;
+            currentSpeed = speed;
+        }
     }
 
     void OnCollisionExit2D(Collision2D collision)
