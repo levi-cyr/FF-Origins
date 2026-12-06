@@ -4,6 +4,7 @@ using UnityEngine.UI;
 using UnityEngine.InputSystem;
 public class PlayerHealth : MonoBehaviour
 {
+    PlayerController playerControllerScript;
     int maxHealth = 8;
     public int currentHealth;
     public Transform startPosition;
@@ -16,6 +17,7 @@ public class PlayerHealth : MonoBehaviour
 
     void Start()
     {
+        playerControllerScript = GetComponent<PlayerController>();
         currentHealth = maxHealth;
         UpdateHealthUI();
     }
@@ -48,6 +50,8 @@ public class PlayerHealth : MonoBehaviour
     public void Die()
     {
         gameOverScreen.SetActive(true);
+        playerControllerScript.canMove = false;
+        playerControllerScript.playerSpeed = 0;
     }
 
     public void OnRestart(InputValue restartValue) 

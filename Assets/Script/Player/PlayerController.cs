@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     [Header("Componentes do Player")]
-    Rigidbody2D playerRb;
+    public Rigidbody2D playerRb;
     Animator playerAnim;
     Vector2 playerInput;
 

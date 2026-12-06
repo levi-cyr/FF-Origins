@@ -13,6 +13,7 @@ public class NPC : MonoBehaviour
             openDialogueBox.SetActive(true);
             playerControllerScript.canMove = false;
             playerControllerScript.playerSpeed = 0;
+            playerControllerScript.playerRb.linearVelocity = new Vector2(0,playerControllerScript.playerRb.linearVelocity.y);
             StartCoroutine(StartCutscene());
         }
     }
